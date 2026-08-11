@@ -1,4 +1,4 @@
-## Hi there 👋
+## I'm taking a Intro to AI class and my teacher wants us to us GitHub so we can share a repository.
 
 <!--
 **KatelynFinlay/KatelynFinlay** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
